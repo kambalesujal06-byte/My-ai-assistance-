@@ -1,0 +1,6 @@
+{
+  "name": "My AI",
+  "description": "A Claude-inspired AI assistant with streaming responses, multimodal file and image understanding, web search grounding, and interactive code and document artifacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
